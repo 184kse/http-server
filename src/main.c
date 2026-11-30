@@ -20,8 +20,7 @@ int main(int argc, char* argv[])
     }
 
     printf("Serveur en écoute sur 127.0.0.1:%d\n", port);
-    printf("Appuie sur Entrée pour arrêter.\n");
-    getchar();
+    run_server(listen_fd);
 
     close(listen_fd);
     return 0;
